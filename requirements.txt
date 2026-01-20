@@ -1,0 +1,4 @@
+pandas
+jupyter
+sqlalchemy
+psychopg2-binary
